@@ -1,0 +1,21 @@
+{
+ "new_items": [],
+ "failures": {
+  "/Q2_G": "2 comps left",
+  "/U4_VCAP": "2 comps left",
+  "/LM5116_EN": "2 comps left",
+  "/DBG_TX": "2 comps left",
+  "/LO": "2 comps left",
+  "/I_PV_SENSE": "2 comps left",
+  "/PV_SENSE": "2 comps left",
+  "/AUX_PG": "2 comps left",
+  "/BAT_DIV": "2 comps left",
+  "/VCCX_5V": "2 comps left",
+  "/SWCLK": "2 comps left",
+  "/5V_AUX": "2 comps left",
+  "/EF_OUT": "3 comps left",
+  "/BATOUT_SENSE": "3 comps left",
+  "/COMP": "3 comps left",
+  "/EF_EN": "3 comps left"
+ }
+}

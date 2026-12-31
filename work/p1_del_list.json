@@ -1,0 +1,129 @@
+{
+ "tracks": [
+  {
+   "net": "/GND",
+   "a": [
+    163.45,
+    85.25
+   ],
+   "b": [
+    163.8,
+    85.6
+   ],
+   "layer": 0,
+   "reason": "tail of deleted dangling via"
+  },
+  {
+   "net": "/GND",
+   "a": [
+    163.9,
+    89.5
+   ],
+   "b": [
+    164.0,
+    89.6
+   ],
+   "layer": 0,
+   "reason": "tail of deleted dangling via"
+  },
+  {
+   "net": "/GND",
+   "a": [
+    162.45,
+    89.5
+   ],
+   "b": [
+    163.9,
+    89.5
+   ],
+   "layer": 0,
+   "reason": "orphaned feed of deleted dangling via"
+  },
+  {
+   "net": "/GND",
+   "a": [
+    129.1272,
+    100.2128
+   ],
+   "b": [
+    129.1272,
+    101.3272
+   ],
+   "layer": 0,
+   "reason": "chain of deleted dangling via"
+  },
+  {
+   "net": "/GND",
+   "a": [
+    129.1272,
+    101.3272
+   ],
+   "b": [
+    129.2,
+    101.4
+   ],
+   "layer": 0,
+   "reason": "chain of deleted dangling via"
+  },
+  {
+   "net": "/EF_ITIMER",
+   "a": [
+    174.2,
+    139.82
+   ],
+   "b": [
+    174.2,
+    140.62
+   ],
+   "layer": 0,
+   "reason": "EF_ITIMER dangling via branch"
+  },
+  {
+   "net": "/EF_ITIMER",
+   "a": [
+    174.2,
+    140.62
+   ],
+   "b": [
+    174.04,
+    140.64
+   ],
+   "layer": 0,
+   "reason": "EF_ITIMER dangling via branch"
+  }
+ ],
+ "vias": [
+  {
+   "net": "/GND",
+   "p": [
+    163.8,
+    85.6
+   ],
+   "reason": "dangling via (user item 1)"
+  },
+  {
+   "net": "/GND",
+   "p": [
+    129.2,
+    101.4
+   ],
+   "reason": "dangling via (user item 1)"
+  },
+  {
+   "net": "/GND",
+   "p": [
+    164.0,
+    89.6
+   ],
+   "reason": "dangling via (user item 1)"
+  },
+  {
+   "net": "/EF_ITIMER",
+   "p": [
+    174.04,
+    140.64
+   ],
+   "reason": "dangling via (user item 1)"
+  }
+ ]
+}

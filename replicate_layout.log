@@ -1,0 +1,5 @@
+12-29 12:55:42 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 473:Plugin executed on: 'linux'
+12-29 12:55:42 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 474:Plugin executed with python version: '3.15.3 (3.15.3-1.fc45.x86_64, Dec  9 2026, 00:00:00) [GCC 16.2.1 20261029 (Red Hat 16.2.1-3)]'
+12-29 12:55:42 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 475:KiCad build version: 10.0.9-3.fc45
+12-29 12:55:42 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 476:Plugin version: 5.0.1
+12-29 12:55:42 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 477:Frame repr: <wx._core.Frame object at 0x7fc5e8526d50>

@@ -1,0 +1,443 @@
+[
+ {
+  "idx": 7,
+  "net": "/COMP",
+  "a": "track@[167.6403, 85.4575]",
+  "b": "C_HF1.1",
+  "comp": 524,
+  "capped": false,
+  "reach": false
+ },
+ {
+  "idx": 8,
+  "net": "/COMP",
+  "a": "R_COMP1.1",
+  "b": "C_HF1.1",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 9,
+  "net": "/LM_FB",
+  "a": "track@[167.6403, 84.8075]",
+  "b": "R_INJ1.2",
+  "comp": 97,
+  "capped": false,
+  "reach": false
+ },
+ {
+  "idx": 10,
+  "net": "/LM_FB",
+  "a": "track@[179.55, 84.5]",
+  "b": "track@[167.6403, 84.8075]",
+  "comp": 400001,
+  "capped": true,
+  "reach": false
+ },
+ {
+  "idx": 11,
+  "net": "/3V3",
+  "a": "J4.1",
+  "b": "C_VDD_BULK1.1",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 12,
+  "net": "/3V3",
+  "a": "C_VDD3.1",
+  "b": "C_VDD_BULK1.1",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 13,
+  "net": "/3V3",
+  "a": "C_VDD1.1",
+  "b": "C_VDD4.1",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 14,
+  "net": "/3V3",
+  "a": "track@[146.4495, 137.4643]",
+  "b": "C_VDD4.1",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 15,
+  "net": "/3V3",
+  "a": "track@[146.4495, 137.4643]",
+  "b": "C_VDD3.1",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 16,
+  "net": "/3V3",
+  "a": "U11.48",
+  "b": "track@[146.4495, 137.4643]",
+  "comp": 25,
+  "capped": false,
+  "reach": false
+ },
+ {
+  "idx": 17,
+  "net": "/3V3",
+  "a": "track@[147.862, 136.0518]",
+  "b": "U11.36",
+  "comp": 25,
+  "capped": false,
+  "reach": false
+ },
+ {
+  "idx": 18,
+  "net": "/3V3",
+  "a": "C_VDD2.1",
+  "b": "track@[147.862, 136.0518]",
+  "comp": 400001,
+  "capped": true,
+  "reach": false
+ },
+ {
+  "idx": 19,
+  "net": "/3V3",
+  "a": "C_VDD2.1",
+  "b": "R_PG_EF1.2",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 20,
+  "net": "/3V3",
+  "a": "R_NRST1.1",
+  "b": "U11.24",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 21,
+  "net": "/3V3",
+  "a": "R_NRST1.1",
+  "b": "U11.36",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 22,
+  "net": "/3V3",
+  "a": "track@[185.85, 134.8]",
+  "b": "R_NRST1.1",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 23,
+  "net": "/3V3",
+  "a": "U9.5",
+  "b": "track@[185.85, 134.8]",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 24,
+  "net": "/3V3",
+  "a": "FB2.1",
+  "b": "C_LDO2.1",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 25,
+  "net": "/3V3",
+  "a": "R_PG_AUX1.2",
+  "b": "FB2.1",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 26,
+  "net": "/5V_AUX",
+  "a": "track@[181.95, 98.75]",
+  "b": "R_LED_PWR1.1",
+  "comp": 400001,
+  "capped": true,
+  "reach": false
+ },
+ {
+  "idx": 27,
+  "net": "/BATOUT_SENSE",
+  "a": "track@[123.5672, 110.2528]",
+  "b": "U11.14",
+  "comp": 400001,
+  "capped": true,
+  "reach": false
+ },
+ {
+  "idx": 28,
+  "net": "/BATOUT_SENSE",
+  "a": "R_BO3.2",
+  "b": "track@[120.55, 88.35]",
+  "comp": 1151,
+  "capped": false,
+  "reach": false
+ },
+ {
+  "idx": 29,
+  "net": "/LO",
+  "a": "R_LO1.1",
+  "b": "U1.15",
+  "comp": 753,
+  "capped": false,
+  "reach": false
+ },
+ {
+  "idx": 30,
+  "net": "/Q2_G",
+  "a": "R_LO1.2",
+  "b": "Q2.4",
+  "comp": 738,
+  "capped": false,
+  "reach": false
+ },
+ {
+  "idx": 31,
+  "net": "/I_PV_SENSE",
+  "a": "track@[146.4495, 141.9643]",
+  "b": "track@[147.65, 103.85]",
+  "comp": 37,
+  "capped": false,
+  "reach": false
+ },
+ {
+  "idx": 32,
+  "net": "/LM5116_EN",
+  "a": "Q7.3",
+  "b": "track@[167.6403, 82.2175]",
+  "comp": 400001,
+  "capped": true,
+  "reach": false
+ },
+ {
+  "idx": 33,
+  "net": "/VCC",
+  "a": "U1.16",
+  "b": "C_VCC1.1",
+  "comp": 106,
+  "capped": false,
+  "reach": false
+ },
+ {
+  "idx": 34,
+  "net": "/VCC",
+  "a": "D_BST1.2",
+  "b": "track@[173.5403, 82.8575]",
+  "comp": 400001,
+  "capped": true,
+  "reach": false
+ },
+ {
+  "idx": 35,
+  "net": "/VCCX_5V",
+  "a": "track@[203.55, 121.45]",
+  "b": "track@[173.5403, 82.2175]",
+  "comp": 400001,
+  "capped": true,
+  "reach": false
+ },
+ {
+  "idx": 36,
+  "net": "/HB",
+  "a": "track@[173.5403, 81.5675]",
+  "b": "C_BST1.1",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 37,
+  "net": "/HB",
+  "a": "D_BST1.1",
+  "b": "track@[173.5403, 81.5675]",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 38,
+  "net": "/BAT_DIV",
+  "a": "R_BAT3.1",
+  "b": "track@[139.75, 116.45]",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 39,
+  "net": "/EF_OUT",
+  "a": "track@[125.45, 124.65]",
+  "b": "C_OUT2.2",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 40,
+  "net": "/EF_OUT",
+  "a": "track@[127.15, 124.45]",
+  "b": "track@[168.275, 120.175]",
+  "comp": 400001,
+  "capped": true,
+  "reach": false
+ },
+ {
+  "idx": 41,
+  "net": "/U4_VCAP",
+  "a": "C_OUT2.1",
+  "b": "track@[175.8, 112.2]",
+  "comp": 128,
+  "capped": false,
+  "reach": false
+ },
+ {
+  "idx": 42,
+  "net": "/EF_EN",
+  "a": "R_OV2.1",
+  "b": "Q8.3",
+  "comp": 400001,
+  "capped": true,
+  "reach": false
+ },
+ {
+  "idx": 43,
+  "net": "/EF_EN",
+  "a": "U3.6",
+  "b": "track@[165.8, 110.2]",
+  "comp": 14,
+  "capped": false,
+  "reach": false
+ },
+ {
+  "idx": 44,
+  "net": "/EF_PG",
+  "a": "track@[154.7745, 140.4643]",
+  "b": "R_PG_EF1.1",
+  "comp": 400001,
+  "capped": true,
+  "reach": false
+ },
+ {
+  "idx": 45,
+  "net": "/EF_PG",
+  "a": "track@[154.7745, 140.4643]",
+  "b": "U3.13",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 46,
+  "net": "/PV_SENSE",
+  "a": "track@[146.4495, 140.9643]",
+  "b": "track@[157.25, 109.75]",
+  "comp": 47,
+  "capped": false,
+  "reach": false
+ },
+ {
+  "idx": 47,
+  "net": "/VREF_3V0",
+  "a": "R_NTC1.1",
+  "b": "C_VREF2.1",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 48,
+  "net": "/VREF_3V0",
+  "a": "track@[157.85, 138.55]",
+  "b": "R_NTC1.1",
+  "comp": 400001,
+  "capped": true,
+  "reach": false
+ },
+ {
+  "idx": 49,
+  "net": "/VREF_3V0",
+  "a": "C_VREF1.1",
+  "b": "U10.2",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 50,
+  "net": "/VREF_3V0",
+  "a": "U10.2",
+  "b": "C_REF2.1",
+  "comp": 400001,
+  "capped": true,
+  "reach": true
+ },
+ {
+  "idx": 51,
+  "net": "/SWCLK",
+  "a": "J4.3",
+  "b": "U11.38",
+  "comp": 400001,
+  "capped": true,
+  "reach": false
+ },
+ {
+  "idx": 52,
+  "net": "/TEMP_SENSE",
+  "a": "D8.3",
+  "b": "C_NTC1.1",
+  "comp": 400001,
+  "capped": true,
+  "reach": false
+ },
+ {
+  "idx": 53,
+  "net": "/TEMP_SENSE",
+  "a": "track@[151.55, 138.75]",
+  "b": "track@[148.862, 144.3768]",
+  "comp": 400001,
+  "capped": true,
+  "reach": false
+ },
+ {
+  "idx": 54,
+  "net": "/AUX_PG",
+  "a": "track@[215.95, 118.15]",
+  "b": "track@[150.362, 136.0518]",
+  "comp": 400001,
+  "capped": true,
+  "reach": false
+ },
+ {
+  "idx": 55,
+  "net": "/DBG_TX",
+  "a": "J5.1",
+  "b": "U11.31",
+  "comp": 400001,
+  "capped": true,
+  "reach": false
+ }
+]

@@ -1,0 +1,115 @@
+unconnected nets 81
+loaded escape stubs 64
+loaded u3 fanout 13
+[1/81] /3V3: routed 16 links len 182.5 Bcu 18.0 vias 8 t 2s
+[2/81] /VREF_3V0: routed 5 links len 109.2 Bcu 15.6 vias 11 t 3s
+[3/81] /5V_AUX: routed 14 links len 154.5 Bcu 27.2 vias 19 t 5s
+[4/81] /I_PV_SENSE: routed 3 links len 84.7 Bcu 25.1 vias 12 t 6s
+[5/81] /PV_SENSE: routed 3 links len 82.2 Bcu 26.8 vias 14 t 8s
+[6/81] /TEMP_SENSE: routed 3 links len 94.7 Bcu 19.1 vias 10 t 10s
+[7/81] /EF_OUT: routed 5 links len 101.9 Bcu 27.2 vias 12 t 12s
+FAIL /U4_VCAP: no route between 2 comps; closest (46.38095775132292,) no path
+[8/81] /U4_VCAP: routed 0 links len 1.1 Bcu 0.0 vias 0 t 12s
+FAIL /LO: no route between 2 comps; closest (41.018064797111045,) timeout
+[9/81] /LO: routed 0 links len 0.0 Bcu 0.0 vias 0 t 30s
+[10/81] /Q2_G: routed 1 links len 45.2 Bcu 12.6 vias 6 t 31s
+[11/81] /SWCLK: routed 1 links len 62.0 Bcu 4.4 vias 2 t 33s
+[12/81] /DBG_TX: routed 1 links len 74.7 Bcu 10.7 vias 2 t 34s
+[13/81] /LM5116_EN: routed 2 links len 30.6 Bcu 3.6 vias 2 t 35s
+FAIL /BAT_DIV: no route between 2 comps; closest (2.510000000000005,) no path
+[14/81] /BAT_DIV: routed 1 links len 3.0 Bcu 0.0 vias 0 t 35s
+FAIL /VCC: no route between 2 comps; closest (5.269833046691331,) no path
+[15/81] /VCC: routed 1 links len 74.3 Bcu 21.2 vias 16 t 38s
+FAIL /HB: no route between 2 comps; closest (1.9575316957842595,) no path
+[16/81] /HB: routed 1 links len 9.8 Bcu 3.3 vias 4 t 39s
+FAIL /VCCX_5V: no route between 2 comps; closest (48.803111994421016,) no path
+[17/81] /VCCX_5V: routed 2 links len 12.8 Bcu 0.0 vias 0 t 39s
+FAIL /AUX_PG: no route between 2 comps; closest (55.52920842664697,) timeout
+[18/81] /AUX_PG: routed 1 links len 22.0 Bcu 3.5 vias 4 t 92s
+[19/81] /BATOUT_SENSE: routed 3 links len 106.3 Bcu 30.2 vias 12 t 95s
+FAIL /EF_EN: no route between 3 comps; closest (30.1111742132385,) no path
+[20/81] /EF_EN: routed 1 links len 21.7 Bcu 6.8 vias 4 t 95s
+[21/81] /EF_PG: routed 2 links len 72.6 Bcu 27.7 vias 18 t 96s
+[22/81] /COMP: routed 2 links len 26.3 Bcu 8.7 vias 6 t 97s
+FAIL /LM_FB: no route between 3 comps; closest (13.543206427578344,) timeout
+[23/81] /LM_FB: routed 3 links len 33.8 Bcu 6.5 vias 5 t 148s
+[24/81] /COMP_C: routed 1 links len 11.8 Bcu 1.8 vias 2 t 148s
+[25/81] /BAT_PROT: routed 1 links len 36.8 Bcu 22.6 vias 6 t 150s
+[26/81] /AUX_RON: routed 1 links len 19.7 Bcu 3.8 vias 4 t 150s
+[27/81] /SS: routed 1 links len 23.2 Bcu 13.5 vias 8 t 150s
+[28/81] /BOOT0: routed 1 links len 8.9 Bcu 3.1 vias 4 t 150s
+[29/81] /EF_ITIMER: routed 1 links len 81.5 Bcu 18.2 vias 7 t 154s
+[30/81] /HO: routed 1 links len 21.0 Bcu 12.3 vias 2 t 154s
+FAIL /EF_DIS: no route between 2 comps; closest (27.60286885977613,) timeout
+[31/81] /EF_DIS: routed 0 links len 1.7 Bcu 0.0 vias 0 t 171s
+[32/81] /SNUB: routed 1 links len 10.4 Bcu 3.3 vias 4 t 171s
+FAIL /Q4_GATE: no route between 2 comps; closest (12.557378558043073,) timeout
+[33/81] /Q4_GATE: routed 0 links len 1.6 Bcu 0.0 vias 0 t 188s
+[34/81] /Q3_GATE: routed 1 links len 26.3 Bcu 16.6 vias 4 t 188s
+[35/81] /LM_EN_N: routed 1 links len 46.9 Bcu 20.6 vias 10 t 190s
+[36/81] /U2_VCAP: routed 1 links len 93.4 Bcu 18.1 vias 16 t 194s
+[37/81] /IPV_AMP: routed 1 links len 22.3 Bcu 7.3 vias 4 t 194s
+[38/81] /DAC_FB: routed 1 links len 43.7 Bcu 23.2 vias 10 t 195s
+FAIL /SWDIO: no route between 2 comps; closest (53.39459137487616,) timeout
+[39/81] /SWDIO: routed 0 links len 1.7 Bcu 0.0 vias 0 t 212s
+[40/81] /EF_NRETRY: routed 1 links len 80.9 Bcu 33.3 vias 6 t 228s
+[41/81] /RT: routed 1 links len 38.6 Bcu 8.0 vias 8 t 229s
+[42/81] /EF_DVDT: routed 1 links len 74.0 Bcu 39.0 vias 12 t 233s
+[43/81] /AUX_BST: routed 1 links len 40.9 Bcu 10.4 vias 8 t 234s
+[44/81] /FB_INJ: routed 1 links len 36.1 Bcu 15.0 vias 10 t 235s
+[45/81] /PWM_FB_ALT: routed 1 links len 40.9 Bcu 26.5 vias 10 t 236s
+[46/81] /EF_RETRY: routed 1 links len 100.7 Bcu 58.6 vias 18 t 240s
+[47/81] /Q1_G: routed 1 links len 33.5 Bcu 23.5 vias 8 t 241s
+[48/81] /LED_FAULT_A: routed 1 links len 33.7 Bcu 21.1 vias 8 t 242s
+FAIL /DBG_RX: no route between 2 comps; closest (64.78097823589884,) no path
+[49/81] /DBG_RX: routed 0 links len 1.7 Bcu 0.0 vias 0 t 242s
+FAIL /DEMB: no route between 2 comps; closest (8.975531758063132,) no path
+[50/81] /DEMB: routed 0 links len 0.0 Bcu 0.0 vias 0 t 242s
+[51/81] /LED_PWR: routed 1 links len 38.3 Bcu 18.7 vias 8 t 243s
+[52/81] /LED_CHG_A: routed 1 links len 37.6 Bcu 21.9 vias 6 t 245s
+FAIL /LED_FAULT: no route between 2 comps; closest (24.581674948831285,) timeout
+[53/81] /LED_FAULT: routed 0 links len 1.7 Bcu 0.0 vias 0 t 261s
+[54/81] /EF_ILIM: routed 1 links len 85.2 Bcu 49.2 vias 14 t 278s
+[55/81] /RAMP: routed 1 links len 20.9 Bcu 12.7 vias 4 t 278s
+FAIL /LED_CHG: no route between 2 comps; closest (27.20185882049239,) no path
+[56/81] /LED_CHG: routed 0 links len 1.1 Bcu 0.0 vias 0 t 278s
+FAIL /UVLO_MON: no route between 2 comps; closest (12.093386622447824,) no path
+[57/81] /UVLO_MON: routed 1 links len 60.6 Bcu 43.8 vias 6 t 281s
+[58/81] /EF_DIS_G: routed 2 links len 56.2 Bcu 26.5 vias 10 t 282s
+[59/81] /PV_PROT: routed 2 links len 28.7 Bcu 20.0 vias 6 t 282s
+[60/81] /BR_SENSE: routed 2 links len 55.2 Bcu 30.4 vias 13 t 307s
+[61/81] /LM_EN_G: routed 2 links len 26.7 Bcu 10.9 vias 8 t 308s
+FAIL /EF_OV: no route between 3 comps; closest (3.003764305001305,) timeout
+[62/81] /EF_OV: routed 0 links len 1.6 Bcu 0.0 vias 0 t 324s
+FAIL /NTC_DIV: no route between 2 comps; closest (3.003764305001317,) no path
+[63/81] /NTC_DIV: routed 1 links len 55.5 Bcu 15.5 vias 8 t 357s
+[64/81] /PV_DIV: routed 2 links len 13.9 Bcu 7.1 vias 3 t 358s
+[65/81] /BAT_OUT: routed 2 links len 78.2 Bcu 53.5 vias 12 t 359s
+FAIL /EF_IMON: no route between 2 comps; closest (46.95712299534543,) no path
+[66/81] /EF_IMON: routed 1 links len 11.1 Bcu 7.9 vias 3 t 370s
+[67/81] /AUX_RAMP: routed 2 links len 10.4 Bcu 0.0 vias 0 t 370s
+FAIL /BO_DIV: no route between 2 comps; closest (2.511620130513375,) timeout
+[68/81] /BO_DIV: routed 1 links len 78.1 Bcu 56.5 vias 14 t 431s
+[69/81] /Q5_G: routed 3 links len 146.6 Bcu 76.9 vias 15 t 435s
+FAIL /DAC_F: no route between 2 comps; closest (9.43308092194699,) timeout
+[70/81] /DAC_F: routed 2 links len 115.8 Bcu 48.8 vias 21 t 487s
+FAIL /NRST: no route between 3 comps; closest (12.87821526804084,) timeout
+[71/81] /NRST: routed 1 links len 8.0 Bcu 4.6 vias 2 t 531s
+FAIL /SW: no route between 2 comps; closest (33.574378717259975,) timeout
+[72/81] /SW: routed 2 links len 27.5 Bcu 15.0 vias 4 t 576s
+[73/81] /AUX_FB: routed 3 links len 40.5 Bcu 9.9 vias 8 t 577s
+FAIL /I_BAT_SENSE: no route between 3 comps; closest (21.477868322531464,) timeout
+[74/81] /I_BAT_SENSE: routed 1 links len 49.2 Bcu 34.7 vias 12 t 623s
+FAIL /BAT_SENSE: no route between 2 comps; closest (13.371870792450844,) timeout
+[75/81] /BAT_SENSE: routed 2 links len 81.5 Bcu 34.8 vias 20 t 677s
+[76/81] /AUX_EN: routed 3 links len 34.9 Bcu 14.2 vias 6 t 678s
+FAIL /AUX_SW: no route between 3 comps; closest (5.136399517171531,) no path
+[77/81] /AUX_SW: routed 1 links len 11.2 Bcu 0.0 vias 0 t 678s
+FAIL /PV_IN: no route between 6 comps; closest (5.630275304103711,) no path
+[78/81] /PV_IN: routed 0 links len 3.0 Bcu 0.0 vias 0 t 678s
+[79/81] /UVLO: routed 5 links len 75.3 Bcu 39.5 vias 14 t 679s
+FAIL /BUCK_VIN: no route between 5 comps; closest (9.956153875869939,) timeout
+[80/81] /BUCK_VIN: routed 3 links len 28.8 Bcu 13.4 vias 6 t 722s
+FAIL /3V3_A: no route between 9 comps; closest (3.788680509095483,) timeout
+[81/81] /3V3_A: routed 3 links len 17.7 Bcu 5.7 vias 4 t 765s
+wrote work/stage_signal.json items 1823 fail nets 30 elapsed 765.0

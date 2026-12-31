@@ -1,0 +1,7 @@
+
+(process:110019): Gdk-CRITICAL **: 22:14:11.353: gdk_screen_get_root_window: assertion 'GDK_IS_SCREEN (screen)' failed
+
+(process:110019): Gdk-CRITICAL **: 22:14:11.353: gdk_window_get_screen: assertion 'GDK_IS_WINDOW (window)' failed
+
+(process:110019): Gdk-CRITICAL **: 22:14:11.353: gdk_screen_get_n_monitors: assertion 'GDK_IS_SCREEN (screen)' failed
+../src/common/dpycmn.cpp(137): assert ""IsOk()"" failed in GetClientArea(): invalid wxDisplay object

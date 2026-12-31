@@ -1,0 +1,49 @@
+ 7 /COMP           A=track@[167.6403, 85.4575] comp=524      || B=C_HF1.1                  comp=150001+ 
+ 8 /COMP           A=R_COMP1.1                comp=150001+  || B=C_HF1.1                  comp=150001+ 
+ 9 /LM_FB          A=track@[167.6403, 84.8075] comp=97       || B=R_INJ1.2                 comp=150001+ 
+10 /LM_FB          A=track@[179.55, 84.5]     comp=150001+  || B=track@[167.6403, 84.8075] comp=97      
+11 /3V3            A=J4.1                     comp=150001+  || B=C_VDD_BULK1.1            comp=150001+ 
+12 /3V3            A=C_VDD3.1                 comp=150001+  || B=C_VDD_BULK1.1            comp=150001+ 
+13 /3V3            A=C_VDD1.1                 comp=150001+  || B=C_VDD4.1                 comp=150001+ 
+14 /3V3            A=track@[146.4495, 137.4643] comp=150001+  || B=C_VDD4.1                 comp=150001+ 
+15 /3V3            A=track@[146.4495, 137.4643] comp=150001+  || B=C_VDD3.1                 comp=150001+ 
+16 /3V3            A=U11.48                   comp=25       || B=track@[146.4495, 137.4643] comp=150001+ 
+17 /3V3            A=track@[147.862, 136.0518] comp=25       || B=U11.36                   comp=150001+ 
+18 /3V3            A=C_VDD2.1                 comp=150001+  || B=track@[147.862, 136.0518] comp=25      
+19 /3V3            A=C_VDD2.1                 comp=150001+  || B=R_PG_EF1.2               comp=150001+ 
+20 /3V3            A=R_NRST1.1                comp=150001+  || B=U11.24                   comp=150001+ 
+21 /3V3            A=R_NRST1.1                comp=150001+  || B=U11.36                   comp=150001+ 
+22 /3V3            A=track@[185.85, 134.8]    comp=150001+  || B=R_NRST1.1                comp=150001+ 
+23 /3V3            A=U9.5                     comp=150001+  || B=track@[185.85, 134.8]    comp=150001+ 
+24 /3V3            A=FB2.1                    comp=150001+  || B=C_LDO2.1                 comp=150001+ 
+25 /3V3            A=R_PG_AUX1.2              comp=150001+  || B=FB2.1                    comp=150001+ 
+26 /5V_AUX         A=track@[181.95, 98.75]    comp=150001+  || B=R_LED_PWR1.1             comp=150001+ 
+27 /BATOUT_SENSE   A=track@[123.5672, 110.2528] comp=150001+  || B=U11.14                   comp=150001+ 
+28 /BATOUT_SENSE   A=R_BO3.2                  comp=1151     || B=track@[120.55, 88.35]    comp=150001+ 
+29 /LO             A=R_LO1.1                  comp=753      || B=U1.15                    comp=72      
+30 /Q2_G           A=R_LO1.2                  comp=738      || B=Q2.4                     comp=150001+ 
+31 /I_PV_SENSE     A=track@[146.4495, 141.9643] comp=37       || B=track@[147.65, 103.85]   comp=150001+ 
+32 /LM5116_EN      A=Q7.3                     comp=150001+  || B=track@[167.6403, 82.2175] comp=85      
+33 /VCC            A=U1.16                    comp=106      || B=C_VCC1.1                 comp=150001+ 
+34 /VCC            A=D_BST1.2                 comp=150001+  || B=track@[173.5403, 82.8575] comp=106     
+35 /VCCX_5V        A=track@[203.55, 121.45]   comp=150001+  || B=track@[173.5403, 82.2175] comp=150001+ 
+36 /HB             A=track@[173.5403, 81.5675] comp=150001+  || B=C_BST1.1                 comp=150001+ 
+37 /HB             A=D_BST1.1                 comp=150001+  || B=track@[173.5403, 81.5675] comp=150001+ 
+38 /BAT_DIV        A=R_BAT3.1                 comp=150001+  || B=track@[139.75, 116.45]   comp=150001+ 
+39 /EF_OUT         A=track@[125.45, 124.65]   comp=150001+  || B=C_OUT2.2                 comp=150001+ 
+40 /EF_OUT         A=track@[127.15, 124.45]   comp=150001+  || B=track@[168.275, 120.175] comp=150001+ 
+41 /U4_VCAP        A=C_OUT2.1                 comp=128      || B=track@[175.8, 112.2]     comp=150001+ 
+42 /EF_EN          A=R_OV2.1                  comp=150001+  || B=Q8.3                     comp=150001+ 
+43 /EF_EN          A=U3.6                     comp=14       || B=track@[165.8, 110.2]     comp=150001+ 
+44 /EF_PG          A=track@[154.7745, 140.4643] comp=150001+  || B=R_PG_EF1.1               comp=150001+ 
+45 /EF_PG          A=track@[154.7745, 140.4643] comp=150001+  || B=U3.13                    comp=150001+ 
+46 /PV_SENSE       A=track@[146.4495, 140.9643] comp=47       || B=track@[157.25, 109.75]   comp=150001+ 
+47 /VREF_3V0       A=R_NTC1.1                 comp=150001+  || B=C_VREF2.1                comp=150001+ 
+48 /VREF_3V0       A=track@[157.85, 138.55]   comp=150001+  || B=R_NTC1.1                 comp=150001+ 
+49 /VREF_3V0       A=C_VREF1.1                comp=150001+  || B=U10.2                    comp=150001+ 
+50 /VREF_3V0       A=U10.2                    comp=150001+  || B=C_REF2.1                 comp=150001+ 
+51 /SWCLK          A=J4.3                     comp=150001+  || B=U11.38                   comp=46      
+52 /TEMP_SENSE     A=D8.3                     comp=150001+  || B=C_NTC1.1                 comp=150001+ 
+53 /TEMP_SENSE     A=track@[151.55, 138.75]   comp=150001+  || B=track@[148.862, 144.3768] comp=44      
+54 /AUX_PG         A=track@[215.95, 118.15]   comp=150001+  || B=track@[150.362, 136.0518] comp=56      
+55 /DBG_TX         A=J5.1                     comp=150001+  || B=U11.31                   comp=39      

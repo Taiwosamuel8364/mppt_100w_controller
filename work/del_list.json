@@ -1,0 +1,350 @@
+{
+ "tracks": [
+  {
+   "net": "/RAMP",
+   "a": [
+    167.6403,
+    82.8575
+   ],
+   "b": [
+    165.9653,
+    82.8575
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/PV_PROT",
+   "a": [
+    183.1375,
+    145.75
+   ],
+   "b": [
+    184.55,
+    145.75
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/Q3_GATE",
+   "a": [
+    183.1375,
+    144.8
+   ],
+   "b": [
+    184.75,
+    144.8
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/AUX_FB",
+   "a": [
+    214.0,
+    117.01
+   ],
+   "b": [
+    215.8375,
+    117.01
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/3V3_A",
+   "a": [
+    151.862,
+    144.3768
+   ],
+   "b": [
+    151.862,
+    146.0643
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/3V3_A",
+   "a": [
+    141.0,
+    88.4
+   ],
+   "b": [
+    142.6875,
+    88.4
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/UVLO",
+   "a": [
+    167.6403,
+    80.9175
+   ],
+   "b": [
+    165.9653,
+    80.9175
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/RT",
+   "a": [
+    167.6403,
+    81.5675
+   ],
+   "b": [
+    165.9653,
+    81.5675
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/SS",
+   "a": [
+    167.6403,
+    84.1575
+   ],
+   "b": [
+    165.9653,
+    84.1575
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/UVLO_MON",
+   "a": [
+    149.362,
+    144.3768
+   ],
+   "b": [
+    149.362,
+    146.0643
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/AUX_EN",
+   "a": [
+    208.875,
+    115.74
+   ],
+   "b": [
+    207.0375,
+    115.74
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/Q4_GATE",
+   "a": [
+    178.075,
+    113.15
+   ],
+   "b": [
+    179.6875,
+    113.15
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/SWDIO",
+   "a": [
+    153.362,
+    136.0518
+   ],
+   "b": [
+    153.362,
+    134.3643
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/AUX_BST",
+   "a": [
+    214.0,
+    114.47
+   ],
+   "b": [
+    215.8375,
+    114.47
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/AUX_SW",
+   "a": [
+    214.0,
+    113.2
+   ],
+   "b": [
+    215.8375,
+    113.2
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/I_BAT_SENSE",
+   "a": [
+    146.4495,
+    142.4643
+   ],
+   "b": [
+    144.762,
+    142.4643
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/PWM_FB_ALT",
+   "a": [
+    152.362,
+    144.3768
+   ],
+   "b": [
+    152.362,
+    146.0643
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/DBG_RX",
+   "a": [
+    154.7745,
+    139.4643
+   ],
+   "b": [
+    156.462,
+    139.4643
+   ],
+   "layer": 0,
+   "reason": "unused dangling stub"
+  },
+  {
+   "net": "/EF_ITIMER",
+   "a": [
+    174.2,
+    139.82
+   ],
+   "b": [
+    174.2,
+    140.62
+   ],
+   "layer": 0,
+   "reason": "EF_ITIMER dangling via branch"
+  },
+  {
+   "net": "/EF_ITIMER",
+   "a": [
+    174.2,
+    140.62
+   ],
+   "b": [
+    174.04,
+    140.64
+   ],
+   "layer": 0,
+   "reason": "EF_ITIMER dangling via branch"
+  },
+  {
+   "net": "/GND",
+   "a": [
+    163.45,
+    85.25
+   ],
+   "b": [
+    163.8,
+    85.6
+   ],
+   "layer": 0,
+   "reason": "GND dangling via tail"
+  },
+  {
+   "net": "/GND",
+   "a": [
+    163.9,
+    89.5
+   ],
+   "b": [
+    164.0,
+    89.6
+   ],
+   "layer": 0,
+   "reason": "GND dangling via tail"
+  },
+  {
+   "net": "/GND",
+   "a": [
+    129.1272,
+    100.2128
+   ],
+   "b": [
+    129.1272,
+    101.3272
+   ],
+   "layer": 0,
+   "reason": "GND dangling via tail"
+  },
+  {
+   "net": "/GND",
+   "a": [
+    129.1272,
+    101.3272
+   ],
+   "b": [
+    129.2,
+    101.4
+   ],
+   "layer": 0,
+   "reason": "GND dangling via tail"
+  }
+ ],
+ "vias": [
+  {
+   "net": "/EF_ITIMER",
+   "p": [
+    174.04,
+    140.64
+   ],
+   "reason": "dangling via"
+  },
+  {
+   "net": "/GND",
+   "p": [
+    163.8,
+    85.6
+   ],
+   "reason": "GND dangling via (replaced by F.Cu stitch)"
+  },
+  {
+   "net": "/GND",
+   "p": [
+    164.0,
+    89.6
+   ],
+   "reason": "GND dangling via (replaced by F.Cu stitch)"
+  },
+  {
+   "net": "/GND",
+   "p": [
+    129.2,
+    101.4
+   ],
+   "reason": "GND dangling via (replaced by F.Cu stitch)"
+  }
+ ]
+}

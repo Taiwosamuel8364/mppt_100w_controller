@@ -1,0 +1,11 @@
+pairs to route 46
+FAIL 0 /COMP: Track [/COMP] on F.Cu, length 1.6750 mm || Pad 1 [/COMP] of C_HF1 on F.Cu closest 10.4 no path
+FAIL 1 /COMP: Pad 1 [/COMP] of R_COMP1 on F.Cu || Pad 1 [/COMP] of C_HF1 on F.Cu closest 10.0 timeout
+FAIL 2 /LM_FB: Track [/LM_FB] on F.Cu, length 1.6750 mm || Pad 2 [/LM_FB] of R_INJ1 on F.Cu closest 24.5 no path
+FAIL 3 /LM_FB: Track [/LM_FB] on F.Cu, length 5.5057 mm || Track [/LM_FB] on F.Cu, length 1.6750 mm closest 11.9 timeout
+OK 4 /3V3: Pad 1 [/3V3] of C_VDD3 on F.Cu || Pad 1 [/3V3] of C_VDD_BULK1 on F.Cu len 5.7 vias 2 t 56s
+FAIL 5 /3V3: Pad 1 [/3V3] of C_VDD1 on F.Cu || Pad 1 [/3V3] of C_VDD4 on F.Cu closest 4.4 timeout
+FAIL 6 /3V3: Track [/3V3] on F.Cu, length 1.6875 mm || Pad 1 [/3V3] of C_VDD4 on F.Cu closest 2.3 timeout
+OK 7 /3V3: Track [/3V3] on F.Cu, length 1.6875 || Pad 1 [/3V3] of C_VDD3 on F.Cu len 47.0 vias 6 t 97s
+FAIL 8 /3V3: Pad 48 [/3V3] of U11 on F.Cu || Track [/3V3] on F.Cu, length 1.6875 mm closest 2.0 no path
+FAIL 9 /3V3: Track [/3V3] on F.Cu, length 1.2875 mm || Pad 36 [/3V3] of U11 on F.Cu closest 7.1 no path

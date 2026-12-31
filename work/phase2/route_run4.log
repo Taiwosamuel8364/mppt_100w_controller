@@ -1,0 +1,19 @@
+masks built in 0.5s; free F=38.3% B=73.7%
+link  1 J4.1-CVB1.1            F.Cu  len= 43.34mm wp=383
+link  2 CVB1.1-CVDD3.1         F.Cu  len=  7.78mm wp=62
+link  3 CVDD1.1-CVDD4.1        F.Cu  len=  6.46mm wp=50
+link  4 CVDD4.1-T1             F.Cu  len=  2.94mm wp=23
+link  5 T1-CVDD3.1             F.Cu  len=  6.91mm wp=50
+link  6 T2-T1                  F.Cu  len=  4.72mm wp=35
+link  7 T2-U11.36              F.Cu  len=  8.03mm wp=70
+link  8 CVDD2.1-T2             F.Cu  len=  3.36mm wp=24
+link  9 CVDD2.1-RPG_EF1        F.Cu  len= 32.14mm wp=298
+link 10 RNRST1-U11.24          F.Cu  len=  7.89mm wp=64
+link 11 RNRST1-U11.36          F.Cu  len=  9.63mm wp=69
+link 12 CLDO3-RNRST1           F.Cu  len= 34.27mm wp=311
+link 13 U9.5-CLDO3             F.Cu  len=  4.95mm wp=38
+link 14 FB2-CLDO3              F.Cu  len= 12.61mm wp=105
+link 15 RPG_AUX1-FB2           F.Cu  len= 30.75mm wp=239
+
+wrote routes_3v3.json
+SUMMARY: F.Cu=15 B.Cu=0 FAIL=0

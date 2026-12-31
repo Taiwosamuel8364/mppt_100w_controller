@@ -1,0 +1,19 @@
+masks built in 0.5s; free F=40.6% B=75.4%
+link  1 J4.1-CVB1.1            B.Cu  len= 38.68mm wp=3 viaA=(100.05, 133.65) viaB=(137.65, 142.25) stubA=0.064 stubB=0.05
+link  2 CVB1.1-CVDD3.1         B.Cu  len=  4.92mm wp=5 viaA=(137.65, 142.25) viaB=(140.15, 138.75) stubA=0.05 stubB=0.05
+link  3 CVDD1.1-CVDD4.1        B.Cu  len= 52.14mm wp=16 viaA=(140.65, 132.25) viaB=(143.95, 135.85000000000002) stubA=0.05 stubB=0.601
+link  4 CVDD4.1-T1             B.Cu  len=  1.79mm wp=2 viaA=(143.95, 135.85000000000002) viaB=(144.75, 137.45) stubA=0.601 stubB=0.018
+link  5 T1-CVDD3.1             B.Cu  len= 44.92mm wp=20 viaA=(144.75, 137.45) viaB=(140.15, 138.75) stubA=0.018 stubB=0.05
+link  6 T2-T1                  FAIL (no F.Cu path; via a=None b=(144.75, 137.45))
+link  7 T2-U11.36              FAIL (no F.Cu path; via a=None b=(155.15, 137.25))
+link  8 CVDD2.1-T2             FAIL (no F.Cu path; via a=(148.65, 132.05) b=None)
+link  9 CVDD2.1-RPG_EF1        B.Cu  len=106.34mm wp=23 viaA=(148.65, 132.05) viaB=(153.25, 102.75) stubA=0.071 stubB=0.03
+link 10 RNRST1-U11.24          B.Cu  len=  4.39mm wp=2 viaA=(157.55, 142.55) viaB=(153.55, 144.35000000000002) stubA=0.071 stubB=0.19
+link 11 RNRST1-U11.36          B.Cu  len=  8.01mm wp=6 viaA=(157.55, 142.55) viaB=(155.15, 137.25) stubA=0.071 stubB=0.432
+link 12 CLDO3-RNRST1           B.Cu  len= 40.43mm wp=11 viaA=(185.85000000000002, 134.85000000000002) viaB=(157.55, 142.55) stubA=0.05 stubB=0.071
+link 13 U9.5-CLDO3             B.Cu  len=  3.74mm wp=3 viaA=(188.05, 137.85000000000002) viaB=(185.85000000000002, 134.85000000000002) stubA=0.071 stubB=0.05
+link 14 FB2-CLDO3              B.Cu  len=  8.51mm wp=3 viaA=(193.45, 131.05) viaB=(185.85000000000002, 134.85000000000002) stubA=0.056 stubB=0.05
+link 15 RPG_AUX1-FB2           B.Cu  len= 16.93mm wp=5 viaA=(207.55, 126.55) viaB=(193.45, 131.05) stubA=0.071 stubB=0.056
+
+wrote routes_3v3.json
+SUMMARY: F.Cu=0 B.Cu=12 FAIL=3

@@ -1,0 +1,49 @@
+ 7 /COMP           A=track@[167.6403, 85.4575] B=C_HF1.1                  compA=524 reachB=False
+ 8 /COMP           A=R_COMP1.1                B=C_HF1.1                  compA=1314013 reachB=True
+ 9 /LM_FB          A=track@[167.6403, 84.8075] B=R_INJ1.2                 compA=97 reachB=False
+10 /LM_FB          A=track@[179.55, 84.5]     B=track@[167.6403, 84.8075] compA=1317105 reachB=False
+11 /3V3            A=J4.1                     B=C_VDD_BULK1.1            compA=1316899 reachB=True
+12 /3V3            A=C_VDD3.1                 B=C_VDD_BULK1.1            compA=1316899 reachB=True
+13 /3V3            A=C_VDD1.1                 B=C_VDD4.1                 compA=1316899 reachB=True
+14 /3V3            A=track@[146.4495, 137.4643] B=C_VDD4.1                 compA=1316899 reachB=True
+15 /3V3            A=track@[146.4495, 137.4643] B=C_VDD3.1                 compA=1316899 reachB=True
+16 /3V3            A=U11.48                   B=track@[146.4495, 137.4643] compA=25 reachB=False
+17 /3V3            A=track@[147.862, 136.0518] B=U11.36                   compA=25 reachB=False
+18 /3V3            A=C_VDD2.1                 B=track@[147.862, 136.0518] compA=1316899 reachB=False
+19 /3V3            A=C_VDD2.1                 B=R_PG_EF1.2               compA=1316899 reachB=True
+20 /3V3            A=R_NRST1.1                B=U11.24                   compA=1316899 reachB=True
+21 /3V3            A=R_NRST1.1                B=U11.36                   compA=1316899 reachB=True
+22 /3V3            A=track@[185.85, 134.8]    B=R_NRST1.1                compA=1316899 reachB=True
+23 /3V3            A=U9.5                     B=track@[185.85, 134.8]    compA=1316899 reachB=True
+24 /3V3            A=FB2.1                    B=C_LDO2.1                 compA=1316899 reachB=True
+25 /3V3            A=R_PG_AUX1.2              B=FB2.1                    compA=1316899 reachB=True
+26 /5V_AUX         A=track@[181.95, 98.75]    B=R_LED_PWR1.1             compA=1329729 reachB=True
+27 /BATOUT_SENSE   A=track@[123.5672, 110.2528] B=U11.14                   compA=1317810 reachB=True
+28 /BATOUT_SENSE   A=R_BO3.2                  B=track@[120.55, 88.35]    compA=1151 reachB=False
+29 /LO             A=R_LO1.1                  B=U1.15                    compA=753 reachB=False
+30 /Q2_G           A=R_LO1.2                  B=Q2.4                     compA=738 reachB=False
+31 /I_PV_SENSE     A=track@[146.4495, 141.9643] B=track@[147.65, 103.85]   compA=1323117 reachB=True
+32 /LM5116_EN      A=Q7.3                     B=track@[167.6403, 82.2175] compA=1314794 reachB=False
+33 /VCC            A=U1.16                    B=C_VCC1.1                 compA=106 reachB=False
+34 /VCC            A=D_BST1.2                 B=track@[173.5403, 82.8575] compA=1314026 reachB=False
+35 /VCCX_5V        A=track@[203.55, 121.45]   B=track@[173.5403, 82.2175] compA=1315516 reachB=True
+36 /HB             A=track@[173.5403, 81.5675] B=C_BST1.1                 compA=1314131 reachB=True
+37 /HB             A=D_BST1.1                 B=track@[173.5403, 81.5675] compA=1314131 reachB=True
+38 /BAT_DIV        A=R_BAT3.1                 B=track@[139.75, 116.45]   compA=1314420 reachB=True
+39 /EF_OUT         A=track@[125.45, 124.65]   B=C_OUT2.2                 compA=1327576 reachB=True
+40 /EF_OUT         A=track@[127.15, 124.45]   B=track@[168.275, 120.175] compA=1327576 reachB=True
+41 /U4_VCAP        A=C_OUT2.1                 B=track@[175.8, 112.2]     compA=128 reachB=False
+42 /EF_EN          A=R_OV2.1                  B=Q8.3                     compA=1321429 reachB=True
+43 /EF_EN          A=U3.6                     B=track@[165.8, 110.2]     compA=14 reachB=False
+44 /EF_PG          A=track@[154.7745, 140.4643] B=R_PG_EF1.1               compA=1314236 reachB=True
+45 /EF_PG          A=track@[154.7745, 140.4643] B=U3.13                    compA=1314236 reachB=True
+46 /PV_SENSE       A=track@[146.4495, 140.9643] B=track@[157.25, 109.75]   compA=47 reachB=False
+47 /VREF_3V0       A=R_NTC1.1                 B=C_VREF2.1                compA=1315308 reachB=True
+48 /VREF_3V0       A=track@[157.85, 138.55]   B=R_NTC1.1                 compA=1315308 reachB=True
+49 /VREF_3V0       A=C_VREF1.1                B=U10.2                    compA=1315308 reachB=True
+50 /VREF_3V0       A=U10.2                    B=C_REF2.1                 compA=1315308 reachB=True
+51 /SWCLK          A=J4.3                     B=U11.38                   compA=1314449 reachB=False
+52 /TEMP_SENSE     A=D8.3                     B=C_NTC1.1                 compA=1318578 reachB=True
+53 /TEMP_SENSE     A=track@[151.55, 138.75]   B=track@[148.862, 144.3768] compA=1318578 reachB=True
+54 /AUX_PG         A=track@[215.95, 118.15]   B=track@[150.362, 136.0518] compA=1315538 reachB=False
+55 /DBG_TX         A=J5.1                     B=U11.31                   compA=1314685 reachB=True

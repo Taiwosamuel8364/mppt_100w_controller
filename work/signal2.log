@@ -1,0 +1,33 @@
+unconnected nets 23 ['/3V3', '/5V_AUX', '/AUX_PG', '/BATOUT_SENSE', '/BAT_DIV', '/COMP', '/DBG_TX', '/EF_EN', '/EF_OUT', '/EF_PG', '/HB', '/I_PV_SENSE', '/LM5116_EN', '/LM_FB', '/LO', '/PV_SENSE', '/Q2_G', '/SWCLK', '/TEMP_SENSE', '/U4_VCAP', '/VCC', '/VCCX_5V', '/VREF_3V0']
+FAIL /Q2_G: 2 comps left; closest 41.5 no path
+[1/23] /Q2_G: routed 0 links t 0s
+FAIL /U4_VCAP: 2 comps left; closest 46.4 no path
+[2/23] /U4_VCAP: routed 0 links t 0s
+FAIL /LM5116_EN: 2 comps left; closest 13.8 no path
+[3/23] /LM5116_EN: routed 0 links t 0s
+FAIL /DBG_TX: 2 comps left; closest 64.9 no path
+[4/23] /DBG_TX: routed 0 links t 0s
+FAIL /LO: 2 comps left; closest 41.0 no path
+[5/23] /LO: routed 0 links t 0s
+FAIL /I_PV_SENSE: 2 comps left; closest 36.8 timeout
+[6/23] /I_PV_SENSE: routed 0 links t 35s
+FAIL /PV_SENSE: 2 comps left; closest 30.3 timeout
+[7/23] /PV_SENSE: routed 0 links t 69s
+FAIL /AUX_PG: 2 comps left; closest 56.1 timeout
+[8/23] /AUX_PG: routed 0 links t 103s
+FAIL /BAT_DIV: 2 comps left; closest 2.5 no path
+[9/23] /BAT_DIV: routed 0 links t 103s
+FAIL /VCCX_5V: 2 comps left; closest 48.6 no path
+[10/23] /VCCX_5V: routed 0 links t 103s
+FAIL /SWCLK: 2 comps left; closest 52.9 timeout
+[11/23] /SWCLK: routed 0 links t 132s
+FAIL /5V_AUX: 2 comps left; closest 37.1 timeout
+[12/23] /5V_AUX: routed 0 links t 166s
+FAIL /EF_OUT: 3 comps left; closest 29.9 timeout
+[13/23] /EF_OUT: routed 0 links t 200s
+FAIL /BATOUT_SENSE: 3 comps left; closest 25.6 timeout
+[14/23] /BATOUT_SENSE: routed 0 links t 235s
+FAIL /COMP: 3 comps left; closest 10.0 no path
+[15/23] /COMP: routed 0 links t 235s
+FAIL /EF_EN: 3 comps left; closest 30.0 no path
+[16/23] /EF_EN: routed 0 links t 235s
